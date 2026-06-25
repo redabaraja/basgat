@@ -45,15 +45,9 @@ class ConsultantDetailsScreen extends StatelessWidget {
                           SizedBox(width: 16),
                           IconButton(
                             onPressed: () {
-                              Navigator.push(
-                                context,
-                                MaterialPageRoute(
-                                  builder: (context) =>
-                                      const RateConsultantScreen(),
-                                ),
-                              );
+                              context.push('/favorites');
                             },
-                            icon: Icon(
+                            icon: const Icon(
                               Icons.bookmark_border,
                               color: Colors.white,
                             ),

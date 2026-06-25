@@ -16,6 +16,7 @@ import '../../features/consultation/presentation/screens/consultations_screen.da
 import '../../features/profile/presentation/screens/personal_info_screen.dart';
 import '../../features/profile/presentation/screens/update_phone_number_screen.dart';
 import '../../features/home/presentation/screens/course_details_screen.dart';
+import '../../features/home/presentation/screens/favorites_screen.dart';
 
 // Reminder: We need to implement SplashScreen and other screens for this to compile fully.
 // For now, I'll refer to them, and we will create them in the next steps.
@@ -83,6 +84,10 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: '/course-details',
       builder: (context, state) => const CourseDetailsScreen(),
+    ),
+    GoRoute(
+      path: '/favorites',
+      builder: (context, state) => const FavoritesScreen(),
     ),
   ],
 );

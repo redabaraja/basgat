@@ -52,7 +52,9 @@ class _CourseDetailsScreenState extends State<CourseDetailsScreen> {
                               Icons.bookmark_border,
                               color: Colors.black,
                             ),
-                            onPressed: () {},
+                            onPressed: () {
+                              context.push('/favorites');
+                            },
                           ),
                         ],
                       ),

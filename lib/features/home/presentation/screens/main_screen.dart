@@ -1,7 +1,7 @@
 import 'package:basgat/features/consultation/presentation/screens/consultations_screen.dart';
 import 'package:basgat/features/home/presentation/screens/courses.dart';
 import 'package:basgat/features/profile/presentation/screens/profile_screen.dart';
-import '../../../../features/progress/presentation/screens/progress_dashboard_screen.dart';
+import '../../../../features/home/presentation/screens/favorites_screen.dart';
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_strings.dart';
 import '../../../../core/theme/app_theme.dart';
@@ -21,7 +21,7 @@ class _MainScreenState extends State<MainScreen> {
     const HomeScreen(),
     const ConsultationsScreen(),
     const Courses(), // Placeholder
-    const ProgressDashboardScreen(),
+    const FavoritesScreen(), // Was ProgressDashboardScreen()
     const ProfileScreen(), // Placeholder
   ];
 
@@ -66,7 +66,7 @@ class _MainScreenState extends State<MainScreen> {
             _buildNavItem(0, 'bar1.png', AppStrings.home),
             _buildNavItem(1, 'bar2.png', AppStrings.consultations),
             _buildNavItem(2, 'bar3.png', AppStrings.courses),
-            _buildNavItem(3, 'bar4.png', 'التقدم'),
+            _buildNavItem(3, 'bar4.png', 'المفضلة'),
             _buildNavItem(4, 'bar5.png', AppStrings.profile),
           ],
         ),
